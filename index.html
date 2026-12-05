@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BoongleDevelopment — Open-Source Minecraft Plugins</title>
+  <meta name="description" content="Open-source, 100% configurable Minecraft plugins for 1.18 – 1.21.x+ by BoongleDevelopment." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span>Boongle<span class="brand-accent">Development</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#plugins">Plugins</a>
+        <a href="#standards">Standards</a>
+        <a href="https://github.com/boongledevelopment" target="_blank" rel="noopener" class="nav-github">
+          GitHub
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge">
+          <span class="pulse"></span>
+          Open-Source Minecraft Plugins &bull; 1.18 – 1.21.x+
+        </div>
+        <h1>Modern, Zero-Bloat Plugins<br />for <span class="gradient-text">Paper &amp; Spigot</span></h1>
+        <p class="hero-sub">
+          Every plugin is 100% configurable, built with comment-preserving config auto-updaters,
+          hex color support, and clean performance across Minecraft 1.18 through the latest releases.
+        </p>
+        <div class="hero-actions">
+          <a href="#plugins" class="btn btn-primary">Explore Plugins</a>
+          <a href="https://github.com/boongledevelopment" target="_blank" rel="noopener" class="btn btn-secondary">View GitHub Profile</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="plugins" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Plugin Catalog</h2>
+            <p class="section-desc">Direct source repositories and compiled v1.0.0 JAR releases.</p>
+          </div>
+          <div class="controls">
+            <input type="search" id="searchInput" class="search-input" placeholder="Search plugins or commands..." aria-label="Search plugins" />
+            <div class="filter-pills" id="filterPills">
+              <button class="pill active" data-category="All">All</button>
+              <button class="pill" data-category="Security">Security</button>
+              <button class="pill" data-category="Storage">Storage</button>
+              <button class="pill" data-category="Gameplay">Gameplay</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="pluginGrid" class="plugin-grid"></div>
+      </div>
+    </section>
+
+    <section id="standards" class="section standards-section">
+      <div class="container">
+        <h2>Built Into Every Plugin</h2>
+        <div class="standards-grid">
+          <div class="standard-card">
+            <div class="standard-icon">&#9881;</div>
+            <h3>Smart Config Auto-Updater</h3>
+            <p>New configuration keys are inserted at their exact hierarchical position on update without losing your custom values or comments.</p>
+          </div>
+          <div class="standard-card">
+            <div class="standard-icon">&#127912;</div>
+            <h3>100% Configurable + Hex</h3>
+            <p>Every message, title, sound, and GUI item is customizable with legacy <code>&amp;</code> codes and 24-bit <code>&amp;#RRGGBB</code> hex colors.</p>
+          </div>
+          <div class="standard-card">
+            <div class="standard-icon">&#9889;</div>
+            <h3>1.18 – 1.21.x+ Ready</h3>
+            <p>Compiled against Spigot 1.18.2 with Java 17 bytecode and zero NMS, running smoothly on Paper, Purpur, and Spigot up to the latest builds.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 BoongleDevelopment &bull; MIT Licensed</span>
+      <a href="https://github.com/boongledevelopment" target="_blank" rel="noopener">github.com/boongledevelopment</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
