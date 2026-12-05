@@ -56,7 +56,7 @@ const FALLBACK_PLUGINS = [
   {
     id: 'boonglestacker',
     name: 'BoongleStacker',
-    version: 'v1.0.0',
+    version: 'v1.0.1',
     mcVersions: '1.18 – 1.21.x+',
     category: 'Performance',
     accent: '#FACC15',
@@ -64,12 +64,12 @@ const FALLBACK_PLUGINS = [
     highlights: [
       'Stacks ground items beyond 64 with floating holograms (3x Diamond)',
       'Preserves custom item names & colors (e.g. 2x &e&lBOOSTER)',
-      'Stacks mobs (3x Zombie) with toggleable 1x vs Nx health & 1x vs Nx loot',
+      'Stacks command-spawned mobs (3x Zombie) with toggleable manual spawns, health & loot',
       'Live /boonglestacker toggle <items|mobs> & /boonglestacker reload'
     ],
     commands: ['/boonglestacker reload', '/boonglestacker toggle items', '/boonglestacker toggle mobs'],
     repoUrl: 'https://github.com/boongledevelopment/BoongleStacker',
-    releaseUrl: 'https://github.com/boongledevelopment/BoongleStacker/releases/tag/v1.0.0'
+    releaseUrl: 'https://github.com/boongledevelopment/BoongleStacker/releases/tag/v1.0.1'
   }
 ];
 
