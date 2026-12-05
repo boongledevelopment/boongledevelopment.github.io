@@ -5,6 +5,7 @@
     "version": "v1.0.0",
     "mcVersions": "1.18 – 1.21.x+",
     "category": "Security",
+    "tier": "Free • Open-Source",
     "accent": "#38BDF8",
     "tagline": "Full authentication system with AES-256-GCM encrypted database storage, optional blindness, and smart config auto-updating.",
     "highlights": [
@@ -17,7 +18,6 @@
       "/register <pw> <pw>",
       "/login <pw>",
       "/logout",
-      "/changepassword <old> <new> <new>",
       "/boongleauth reload"
     ],
     "repoUrl": "https://github.com/boongledevelopment/BoongleAuth",
@@ -29,6 +29,7 @@
     "version": "v1.0.0",
     "mcVersions": "1.18 – 1.21.x+",
     "category": "Storage",
+    "tier": "Free • Open-Source",
     "accent": "#22C55E",
     "tagline": "Up to 99,999 54-slot player vaults with LuckPerms permission limits, a 54-slot paginated selector GUI, and full custom item preservation.",
     "highlights": [
@@ -41,8 +42,7 @@
       "/pv",
       "/pv <1-99999>",
       "/boonglevaults reload",
-      "/boonglevaults reset <player>",
-      "/boonglevaults resetall"
+      "/boonglevaults reset <player>"
     ],
     "repoUrl": "https://github.com/boongledevelopment/BoongleVaults",
     "releaseUrl": "https://github.com/boongledevelopment/BoongleVaults/releases/tag/v1.0.0"
@@ -53,6 +53,7 @@
     "version": "v1.0.0",
     "mcVersions": "1.18 – 1.21.x+",
     "category": "Gameplay",
+    "tier": "Free • Open-Source",
     "accent": "#A855F7",
     "tagline": "Overrides vanilla & EssentialsX /enchant with unlimited enchantment levels (e.g. 5000) and adds the custom Radius area-mining enchantment.",
     "highlights": [
@@ -68,5 +69,28 @@
     ],
     "repoUrl": "https://github.com/boongledevelopment/BoongleEnchants",
     "releaseUrl": "https://github.com/boongledevelopment/BoongleEnchants/releases/tag/v1.0.0"
+  },
+  {
+    "id": "boonglestacker",
+    "name": "BoongleStacker",
+    "version": "v1.0.0",
+    "mcVersions": "1.18 – 1.21.x+",
+    "category": "Performance",
+    "tier": "Free • Open-Source",
+    "accent": "#FACC15",
+    "tagline": "Item and mob stacking with floating holograms, custom-named item support (2x &e&lBOOSTER), and configurable health & loot multipliers.",
+    "highlights": [
+      "Stacks ground items beyond 64 with floating holograms (3x Diamond)",
+      "Preserves custom item names & colors (e.g. 2x &e&lBOOSTER)",
+      "Stacks mobs (3x Zombie) with toggleable 1x vs Nx health & 1x vs Nx loot",
+      "Live /boonglestacker toggle <items|mobs> & /boonglestacker reload"
+    ],
+    "commands": [
+      "/boonglestacker reload",
+      "/boonglestacker toggle items",
+      "/boonglestacker toggle mobs"
+    ],
+    "repoUrl": "https://github.com/boongledevelopment/BoongleStacker",
+    "releaseUrl": "https://github.com/boongledevelopment/BoongleStacker/releases/tag/v1.0.0"
   }
 ]

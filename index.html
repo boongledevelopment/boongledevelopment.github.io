@@ -22,7 +22,9 @@
       </a>
       <nav class="nav-links">
         <a href="#plugins">Plugins</a>
+        <a href="#licensing">Free &amp; Paid</a>
         <a href="#standards">Standards</a>
+        <a href="#setup">Quick Setup</a>
         <a href="https://github.com/boongledevelopment" target="_blank" rel="noopener" class="nav-github">
           GitHub
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
@@ -64,11 +66,37 @@
               <button class="pill" data-category="Security">Security</button>
               <button class="pill" data-category="Storage">Storage</button>
               <button class="pill" data-category="Gameplay">Gameplay</button>
+              <button class="pill" data-category="Performance">Performance</button>
             </div>
           </div>
         </div>
 
         <div id="pluginGrid" class="plugin-grid"></div>
+      </div>
+    </section>
+
+    <section id="licensing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Free Open-Source &amp; Premium Plugins</h2>
+            <p class="section-desc">Clear licensing and where to obtain each type of BoongleDevelopment release.</p>
+          </div>
+        </div>
+        <div class="tier-grid">
+          <div class="tier-card tier-free">
+            <span class="tier-tag">MIT Open-Source</span>
+            <h3>Free Plugins</h3>
+            <p>All free BoongleDevelopment plugins are <strong>100% open-source</strong> on GitHub. You can inspect the full Java source code, compile JARs yourself, or download pre-built releases directly from GitHub.</p>
+            <a href="https://github.com/boongledevelopment?tab=repositories" target="_blank" rel="noopener" class="card-btn card-btn-repo">Browse Open-Source Repos</a>
+          </div>
+          <div class="tier-card tier-paid">
+            <span class="tier-tag tier-tag-paid">Commercial Releases</span>
+            <h3>Paid / Premium Plugins</h3>
+            <p>Premium BoongleDevelopment plugins are closed-source commercial releases and must be purchased via <strong>BuiltByBit</strong> or other official listed marketplaces to receive a license and updates.</p>
+            <a href="https://builtbybit.com/" target="_blank" rel="noopener" class="card-btn card-btn-paid">Visit BuiltByBit</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -90,6 +118,34 @@
             <div class="standard-icon">&#9889;</div>
             <h3>1.18 – 1.21.x+ Ready</h3>
             <p>Compiled against Spigot 1.18.2 with Java 17 bytecode and zero NMS, running smoothly on Paper, Purpur, and Spigot up to the latest builds.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="setup" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Quick Server Setup</h2>
+            <p class="section-desc">Up and running in under a minute on Paper, Purpur, or Spigot 1.18+.</p>
+          </div>
+        </div>
+        <div class="setup-steps">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h4>Download JAR</h4>
+            <p>Grab the latest <code>v1.0.0</code> release JAR from the plugin's GitHub Releases page (or BuiltByBit for paid plugins).</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h4>Drop into <code>/plugins</code></h4>
+            <p>Place the JAR into your server's <code>plugins/</code> folder and restart your server.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h4>Customize &amp; Live Reload</h4>
+            <p>Edit <code>config.yml</code> and <code>messages.yml</code> with hex colors, then apply changes live with each plugin's <code>reload</code> command.</p>
           </div>
         </div>
       </div>

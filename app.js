@@ -52,6 +52,24 @@ const FALLBACK_PLUGINS = [
     commands: ['/enchant [player] <enchant> [level]', '/enchant radius <1-15>', '/boongleenchants reload'],
     repoUrl: 'https://github.com/boongledevelopment/BoongleEnchants',
     releaseUrl: 'https://github.com/boongledevelopment/BoongleEnchants/releases/tag/v1.0.0'
+  },
+  {
+    id: 'boonglestacker',
+    name: 'BoongleStacker',
+    version: 'v1.0.0',
+    mcVersions: '1.18 – 1.21.x+',
+    category: 'Performance',
+    accent: '#FACC15',
+    tagline: 'Item and mob stacking with floating holograms, custom-named item support (2x &e&lBOOSTER), and configurable health & loot multipliers.',
+    highlights: [
+      'Stacks ground items beyond 64 with floating holograms (3x Diamond)',
+      'Preserves custom item names & colors (e.g. 2x &e&lBOOSTER)',
+      'Stacks mobs (3x Zombie) with toggleable 1x vs Nx health & 1x vs Nx loot',
+      'Live /boonglestacker toggle <items|mobs> & /boonglestacker reload'
+    ],
+    commands: ['/boonglestacker reload', '/boonglestacker toggle items', '/boonglestacker toggle mobs'],
+    repoUrl: 'https://github.com/boongledevelopment/BoongleStacker',
+    releaseUrl: 'https://github.com/boongledevelopment/BoongleStacker/releases/tag/v1.0.0'
   }
 ];
 
