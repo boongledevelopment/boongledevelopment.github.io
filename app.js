@@ -70,6 +70,24 @@ const FALLBACK_PLUGINS = [
     commands: ['/boonglestacker reload', '/boonglestacker toggle items', '/boonglestacker toggle mobs'],
     repoUrl: 'https://github.com/boongledevelopment/BoongleStacker',
     releaseUrl: 'https://github.com/boongledevelopment/BoongleStacker/releases/tag/v1.0.1'
+  },
+  {
+    id: 'boonglescoreboard',
+    name: 'BoongleScoreboard',
+    version: 'v1.0.0',
+    mcVersions: '1.18 – 1.21.x+',
+    category: 'Visual',
+    accent: '#F97316',
+    tagline: 'Flicker-free sidebar scoreboard with orange accent theme, custom resource-pack Unicode title support, toggleable numbers, and PlaceholderAPI.',
+    highlights: [
+      'Flicker-free per-player sidebar with animated & custom resource-pack titles',
+      'Toggleable sidebar numbers (1, 2, 3...) via config or /sb togglenumbers',
+      'PlaceholderAPI support (%...%) with clean placeholder-free default config',
+      'Comment-preserving config auto-updater & live /sb reload'
+    ],
+    commands: ['/sb toggle', '/sb togglenumbers', '/sb reload'],
+    repoUrl: 'https://github.com/boongledevelopment/BoongleScoreboard',
+    releaseUrl: 'https://github.com/boongledevelopment/BoongleScoreboard/releases/tag/v1.0.0'
   }
 ];
 
