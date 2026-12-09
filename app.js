@@ -20,20 +20,20 @@ const FALLBACK_PLUGINS = [
   {
     id: 'boonglevaults',
     name: 'BoongleVaults',
-    version: 'v1.0.0',
+    version: 'v1.0.1',
     mcVersions: '1.18 – 1.21.x+',
     category: 'Storage',
     accent: '#22C55E',
-    tagline: 'Up to 99,999 54-slot player vaults with LuckPerms permission limits, a 54-slot paginated selector GUI, and full custom item preservation.',
+    tagline: 'Up to 99,999 54-slot player vaults with LuckPerms limits, paginated selector GUI, item blacklist, and SQLite/MySQL cross-server sync.',
     highlights: [
-      'Up to 99,999 54-slot vaults per player backed by async SQLite',
+      'Up to 99,999 54-slot vaults per player (SQLite & MySQL/MariaDB sync)',
       '54-slot /pv selector GUI with Back/Next pagination & live item counts',
       'LuckPerms group & user limits (boonglevaults.amount.<n>) + unlimited for OPs',
-      'Preserves custom items\' PDC/NBT & actions + /vaults reset & resetall'
+      'Configurable item blacklist (*_SHULKER_BOX) & full custom item preservation'
     ],
     commands: ['/pv', '/pv <1-99999>', '/boonglevaults reload', '/boonglevaults reset <player>'],
     repoUrl: 'https://github.com/boongledevelopment/BoongleVaults',
-    releaseUrl: 'https://github.com/boongledevelopment/BoongleVaults/releases/tag/v1.0.0'
+    releaseUrl: 'https://github.com/boongledevelopment/BoongleVaults/releases/tag/v1.0.1'
   },
   {
     id: 'boongleenchants',
