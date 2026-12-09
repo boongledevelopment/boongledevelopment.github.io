@@ -88,6 +88,24 @@ const FALLBACK_PLUGINS = [
     commands: ['/sb toggle', '/sb togglenumbers', '/sb reload'],
     repoUrl: 'https://github.com/boongledevelopment/BoongleScoreboard',
     releaseUrl: 'https://github.com/boongledevelopment/BoongleScoreboard/releases/tag/v1.0.0'
+  },
+  {
+    id: 'boonglevouchers',
+    name: 'BoongleVouchers',
+    version: 'v1.0.0',
+    mcVersions: '1.18 – 1.21.x+',
+    category: 'Gameplay',
+    accent: '#EF4444',
+    tagline: 'Persistent redeemable vouchers with per-voucher .yml files, console/player commands, direct items, enchantments, and circle firework effects.',
+    highlights: [
+      'Persistent across restarts via PersistentDataContainer',
+      'Per-voucher .yml files in vouchers/ with 2 default examples',
+      'Console/player commands (%player%), direct items & enchanted books',
+      'Configurable circle firework effect & live /voucher reload'
+    ],
+    commands: ['/voucher give <player> <voucher> [amount]', '/voucher list', '/voucher reload'],
+    repoUrl: 'https://github.com/boongledevelopment/BoongleVouchers',
+    releaseUrl: 'https://github.com/boongledevelopment/BoongleVouchers/releases/tag/v1.0.0'
   }
 ];
 
